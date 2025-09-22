@@ -1,0 +1,41 @@
+/* Todo app projects */
+.todo-container{
+    margin: 25px;
+    height: 15rem;
+    background-color: rgb(212, 192, 192);
+    border-radius: 20px;
+}
+.content{
+    margin: 40px;
+}
+.todo-container h1{
+    font-size: 45px;
+    font-weight: 700;
+    margin: 20px;
+}
+
+input {
+    /* min-width: 100%; */
+    background-color: rgb(222, 191, 191);
+}
+/* .todu-items {
+    text-align: left;
+} */
+
+.kg-button{
+    min-width: 5rem;
+}
+
+.kg-row {
+    margin: 10px 5px;
+    text-align: left;
+}
+
+/* Bharat clock  */
+
+.contents p{
+    font-size: 22px;
+}
+.contents p span{
+    font-weight: 600;
+}
